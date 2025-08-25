@@ -1,0 +1,21 @@
+[package]
+name = "vm-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+kvm-ioctls.workspace = true
+kvm-bindings.workspace = true
+vm-memory.workspace = true
+linux-loader.workspace = true
+vmm-sys-util.workspace = true
+vm-device.workspace = true
+
+serde.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+log.workspace = true
+libc.workspace = true
+nix.workspace = true

@@ -1,0 +1,20 @@
+[package]
+name = "snapshot"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+vm-core = { path = "../vm-core" }
+crypto = { path = "../crypto" }
+
+kvm-ioctls.workspace = true
+kvm-bindings.workspace = true
+vm-memory.workspace = true
+
+serde.workspace = true
+bincode.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+log.workspace = true

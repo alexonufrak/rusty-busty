@@ -1,0 +1,20 @@
+[package]
+name = "crypto"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+aes.workspace = true
+cipher.workspace = true
+xts-mode.workspace = true
+argon2.workspace = true
+rand.workspace = true
+
+anyhow.workspace = true
+thiserror.workspace = true
+log.workspace = true
+
+[dev-dependencies]
+hex = "0.4"
